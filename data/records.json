@@ -7555,5 +7555,336 @@
   "source_published_at": "2026-11-24T16:00:00Z",
   "reviewed_at": "2026-11-28",
   "review_note": "只读 HTTPS 获取官方文章 HTML 及其直接引用的公开前端脚本，读到 Introducing Epochal 完整正文与团队名单；HTML JSON-LD 标注 2026-11-24 08:00 PST，脚本文内日期同为 11-24。未执行脚本，不从聚合条目推断离职日、职衔或融资额。"
+ },
+ {
+  "id": "nvidia-20261201-congress-testimony",
+  "date": "2026-12-01",
+  "title": "黄仁勋国会作证前为对华芯片策略辩护",
+  "summary": "英伟达 CEO 黄仁勋 12 月 1 日向国会提交五页书面证词，称限制美国供应商反而会给华为等对手受保护的本土市场，坚称英伟达遵守出口管制、未向他认定会转售中国的客户出售受限芯片；当天他接受众议院两个委员会闭门质询。",
+  "type": "policy",
+  "companies": [
+   {
+    "name": "NVIDIA",
+    "slug": "nvidia"
+   }
+  ],
+  "person": "黄仁勋（Jensen Huang）",
+  "tags": [
+   "出口管制",
+   "证词",
+   "中国"
+  ],
+  "sources": [
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+   }
+  ],
+  "status": "reported",
+  "scope": "talent",
+  "reviewed_at": "2026-12-03",
+  "review_note": "已读 TechCrunch 12 月 1 日报道：证词要点（限制供应商让华为获得受保护市场、未向可疑客户售芯）按报道转述；未取得证词全文，摘要不补写未引用的段落。"
+ },
+ {
+  "id": "nvidia-20261202-house-hearing",
+  "date": "2026-12-02",
+  "title": "黄仁勋闭门听证 12 小时：承认芯片流入中国",
+  "summary": "黄仁勋 12 月 1 日在美国众议院接受近 12 小时闭门质询，承认部分英伟达芯片被转售到中国，与此前「无证据」的说法相反；多名议员批评他以「不记得」回避关键问题。他还作证称副总统万斯曾致电董事会推动其复职。路透报道 Megaspeed 涉及 133 亿美元受管制硬件合同。",
+  "type": "policy",
+  "companies": [
+   {
+    "name": "NVIDIA",
+    "slug": "nvidia"
+   }
+  ],
+  "person": "黄仁勋（Jensen Huang）",
+  "tags": [
+   "国会",
+   "出口管制",
+   "听证"
+  ],
+  "sources": [
+   {
+    "name": "TechCrunch · 引路透社与委员会声明",
+    "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+   }
+  ],
+  "status": "reported",
+  "scope": "talent",
+  "reviewed_at": "2026-12-03",
+  "review_note": "已读 TechCrunch 12 月 2 日报道（引众议院外交委员会声明、路透社与议员表态）：转售承认、万斯致电与 Megaspeed 合同额均按报道转述；笔录尚未公开，摘要不补写未披露证词内容。"
+ },
+ {
+  "id": "bytedance-20261202-zhang-nan",
+  "date": "2026-12-02",
+  "title": "张楠卸任剪映业务负责人，转任内部顾问",
+  "summary": "据 12 月 2 日报道，张楠卸任剪映业务负责人、转任内部顾问；原向她汇报的支颖接管剪映、CapCut、即梦、Dreamina 与醒图，即梦模型算法团队交由曾妍负责。张楠 2024 年卸任抖音集团 CEO 后专注剪映，字节正重算 AI 视频的商业价值。",
+  "type": "reorg",
+  "companies": [
+   {
+    "name": "字节跳动",
+    "slug": "bytedance"
+   }
+  ],
+  "person": "张楠",
+  "tags": [
+   "组织调整",
+   "AI 视频",
+   "字节跳动"
+  ],
+  "sources": [
+   {
+    "name": "钛媒体",
+    "url": "https://www.tmtpost.com/8227064.html"
+   }
+  ],
+  "status": "reported",
+  "scope": "talent",
+  "reviewed_at": "2026-12-03",
+  "review_note": "已读钛媒体 12 月 3 日报道（其称 12 月 2 日媒体披露）：交接范围与人员分工按原文；字节未官方确认，摘要保留「据 12 月 2 日报道」，不推断原因。"
+ },
+ {
+  "id": "us-senate-20261202-sanders-ai-emergency",
+  "date": "2026-12-02",
+  "title": "桑德斯在参议院宣布 AI 为「国家紧急状态」",
+  "summary": "美国参议员伯尼·桑德斯 12 月 2 日在参议院发言宣布 AI 进入「国家紧急状态」，援引 Bengio、Hinton 等警告，称国会不能让这项技术在没有基本保障下继续开发；他表示未来数周将推动立法暂停先进 AI、禁止超级智能。今年 47 项数据中心公投中仅 1 项支持建设。",
+  "type": "policy",
+  "companies": [
+   {
+    "name": "其他",
+    "slug": "other"
+   }
+  ],
+  "person": "伯尼·桑德斯（Bernie Sanders）",
+  "tags": [
+   "政策",
+   "立法",
+   "超级智能"
+  ],
+  "sources": [
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+   }
+  ],
+  "status": "reported",
+  "scope": "talent",
+  "reviewed_at": "2026-12-03",
+  "review_note": "已读 TechCrunch 12 月 2 日报道（含其转述的参议院发言与 X 直播）：引述专家、立法目标与公投数据均按报道；法案尚未提出，摘要写「将推动」而非已提交。"
+ },
+ {
+  "id": "anthropic-20261130-pretraining-delay",
+  "date": "2026-11-30",
+  "title": "Anthropic 推迟新前沿模型预训练六周",
+  "summary": "Anthropic 11 月 30 日表示把下一代前沿模型的预训练推迟六周，并强调这不是安全事件后的反应；同日 CEO Dario Amodei 发表长文，提出一整套放慢前沿 AI 速度的立法建议。此前 OpenAI 与 Anthropic 高层都公开呼吁行业「慢下来」。",
+  "type": "governance",
+  "companies": [
+   {
+    "name": "Anthropic",
+    "slug": "anthropic"
+   }
+  ],
+  "person": "Dario Amodei",
+  "tags": [
+   "安全",
+   "监管",
+   "预训练"
+  ],
+  "sources": [
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+   }
+  ],
+  "status": "reported",
+  "scope": "talent",
+  "reviewed_at": "2026-12-03",
+  "review_note": "已读 TechCrunch 11 月 30 日报道：六周延迟与「非安全事件所致」的表述按原文；Amodei 立法建议的内容按转述，未读其长文原文。"
+ },
+ {
+  "id": "openai-20261130-pace-ai",
+  "date": "2026-11-30",
+  "title": "OpenAI 附和放缓 AI，但没给执行机制",
+  "summary": "在 Amodei 发文数小时后，OpenAI 的 Sam Altman 与 Greg Brockman 发博客提出对超级智能设置「随安全信心演进的限制」，并要求企业按能力阈值证明防护充分，但未提政府角色与执行机制。公司 9 月因安全事故暂停最强模型训练、10 月 1 日恢复。",
+  "type": "sentiment",
+  "companies": [
+   {
+    "name": "OpenAI",
+    "slug": "openai"
+   }
+  ],
+  "person": "Sam Altman、Greg Brockman",
+  "tags": [
+   "安全",
+   "治理",
+   "超级智能"
+  ],
+  "sources": [
+   {
+    "name": "TechCrunch · 引 OpenAI 博客",
+    "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+   }
+  ],
+  "status": "reported",
+  "scope": "talent",
+  "reviewed_at": "2026-12-03",
+  "review_note": "已读 TechCrunch 11 月 30 日报道（引 OpenAI 博客与安全事件回顾）：博客主张与 9 月暂停训练的时间线按报道；未直读博客全文，摘要不补写未引用的主张。"
+ },
+ {
+  "id": "character-ai-20261201-data-sale",
+  "date": "2026-12-01",
+  "title": "破产的 Character.AI 拟 1000 万美元卖用户数据",
+  "summary": "已破产的 Character.AI 正拍卖 2100 万个美国账户数据，含对话、IP、位置与部分账户的风险评分，唯一已披露买家是匿名实体 Smirks and Pangs，出价 1000 万美元；42 位州总检察长反对，称买家不受原隐私政策约束。平台仍有 1200 万日活用户。",
+  "type": "governance",
+  "companies": [
+   {
+    "name": "Character.AI",
+    "slug": "character-ai"
+   }
+  ],
+  "person": "Character.AI",
+  "tags": [
+   "破产",
+   "数据隐私",
+   "聊天机器人"
+  ],
+  "sources": [
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+   }
+  ],
+  "status": "reported",
+  "scope": "talent",
+  "reviewed_at": "2026-12-03",
+  "review_note": "已读 TechCrunch 12 月 1 日报道：数据范围、买家名称与出价、总检察长反对均按原文；「买家不受隐私政策约束」是总检察长意见，摘要已标注为反对理由。"
+ },
+ {
+  "id": "arm-20261203-haas",
+  "date": "2026-12-03",
+  "title": "Arm CEO 哈斯拒绝英伟达邀约，留任至 2033 年",
+  "summary": "据《金融时报》，Arm CEO 雷内·哈斯拒绝英伟达的 CEO 职位邀约，换来一份价值数亿美元的薪酬方案并承诺留任至 2033 年；方案需股东批准，现金加股票分五年支付。英伟达上月曾接洽他接替黄仁勋，他用这一邀约作为谈判筹码。",
+  "type": "governance",
+  "companies": [
+   {
+    "name": "Arm",
+    "slug": "arm"
+   },
+   {
+    "name": "NVIDIA",
+    "slug": "nvidia"
+   }
+  ],
+  "person": "雷内·哈斯（Rene Haas）",
+  "tags": [
+   "CEO更替",
+   "薪酬",
+   "Arm"
+  ],
+  "sources": [
+   {
+    "name": "IT之家 · 引《金融时报》",
+    "url": "https://www.ithome.com/1/036/252.htm"
+   }
+  ],
+  "status": "reported",
+  "scope": "talent",
+  "reviewed_at": "2026-12-03",
+  "review_note": "已读 IT之家 12 月 3 日报道（引《金融时报》）：邀约、薪酬结构与 2033 年承诺按转述；未读 FT 原文，薪酬总额只写「数亿美元」，不补具体数字。"
+ },
+ {
+  "id": "stepfun-20261203-options",
+  "date": "2026-12-03",
+  "title": "阶跃星辰回购离职员工期权引发诉讼",
+  "summary": "财新 12 月 3 日报道，阶跃星辰回购离职员工期权引发诉讼，公司已备近亿元回购款。报道称离职员工多在 2025 年公司困难时期主动或被动离开，公司未按协议时间回购，后拆除红筹架构，双方就回购价格拉锯。",
+  "type": "governance",
+  "companies": [
+   {
+    "name": "阶跃星辰",
+    "slug": "stepfun"
+   }
+  ],
+  "person": "阶跃星辰",
+  "tags": [
+   "期权",
+   "劳动纠纷",
+   "阶跃星辰"
+  ],
+  "sources": [
+   {
+    "name": "财新 · 独家",
+    "url": "https://www.caixin.com/2026-12-03/102511301.html"
+   }
+  ],
+  "status": "reported",
+  "scope": "talent",
+  "reviewed_at": "2026-12-03",
+  "review_note": "财新原文为付费墙，仅读到标题、导语与页面摘要：回购款规模与纠纷经过按可读部分转述；公司未公开回应，摘要不补写诉讼细节与判决。"
+ },
+ {
+  "id": "anthropic-20261203-rajan-troll",
+  "date": "2026-12-03",
+  "title": "传 Rajan Troll 加入 Anthropic",
+  "summary": "匿名爆料号 @ArfurGrok 先后发帖称 Rajan Troll 已离开 OpenAI、随后加入 Anthropic；聚合站 Talent.dinq.me 的变动记录也列出同一条。本人时间线未见声明。",
+  "type": "join",
+  "companies": [
+   {
+    "name": "Anthropic",
+    "slug": "anthropic"
+   },
+   {
+    "name": "OpenAI",
+    "slug": "openai"
+   }
+  ],
+  "person": "Rajan Troll",
+  "tags": [
+   "小道消息",
+   "加入",
+   "Anthropic"
+  ],
+  "sources": [
+   {
+    "name": "X · @ArfurGrok（匿名爆料号）",
+    "url": "https://x.com/ArfurGrok/status/2128295670847271168"
+   },
+   {
+    "name": "X · @ArfurGrok（离职帖）",
+    "url": "https://x.com/ArfurGrok/status/2128065550521962889"
+   }
+  ],
+  "status": "lead",
+  "scope": "talent",
+  "reviewed_at": null,
+  "review_note": "两条匿名爆料帖 + 聚合站记录，未见本人声明或媒体报道；按未证实线索收录。"
+ },
+ {
+  "id": "anthropic-20261201-resignation-note",
+  "date": "2026-12-01",
+  "title": "前 Anthropic 员工的离职信：安全叙事加速了竞赛",
+  "summary": "记者 Shiring Haffary 在 X 贴出一名前 Anthropic 员工的离职信摘录，写信人称已离职数月，担心「Anthropic 为了 AI 安全必须保持领先」的信念既加速了竞赛，也伤害了其他目标。摘录未署名，也未提供完整原文。",
+  "type": "sentiment",
+  "companies": [
+   {
+    "name": "Anthropic",
+    "slug": "anthropic"
+   }
+  ],
+  "person": "（匿名，前 Anthropic 员工）",
+  "tags": [
+   "从业者观察",
+   "安全",
+   "离职"
+  ],
+  "sources": [
+   {
+    "name": "X · @shiringhaffary（记者转述）",
+    "url": "https://x.com/shiringhaffary/status/2127886874459230307"
+   }
+  ],
+  "status": "lead",
+  "scope": "talent",
+  "reviewed_at": null,
+  "review_note": "仅记者转述的摘录、写信人匿名，无法核实原文与在职时间；按未证实线索收录，只复述可见引文。"
  }
 ]
