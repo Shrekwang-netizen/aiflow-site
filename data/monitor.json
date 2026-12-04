@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-03T15:18:31+08:00",
- "mode": "daily-scan",
+ "checked_at": "2026-12-04T09:30:01+08:00",
+ "mode": "scheduled-scan",
  "coverage": "visible-window",
  "accounts_checked": [
   "OpenAI",
@@ -60,42 +60,42 @@
  "accounts_failed": [
   "cursor_ai"
  ],
- "posts_read": 109,
+ "posts_read": 95,
  "new_records": 0,
  "reviewed_records": 0,
- "summary": "12 月 3 日巡检：54 个启用账号中 53 个读取成功（11-26 16:32 至 12-03 15:18，109 条可见帖子，7 条关键词命中），@cursor_ai 主页已不存在，需更新观察名单。本轮人工补充 11 条（含 2 条待核线索）：黄仁勋 12-1 书面证词与 12-2 闭门听证、桑德斯宣布 AI「国家紧急状态」、Anthropic 推迟预训练六周与 OpenAI 的放缓表态、张楠卸任剪映负责人、Arm CEO 拒绝英伟达邀约、Character.AI 拍卖用户数据、阶跃星辰期权回购纠纷。媒体 RSS 10 个源可读；财新等源存在付费墙，已在 review_note 标注。",
+ "summary": "已依次运行 X、媒体、手动链接、DINQ/RSSHub/HN/Blind 等采集，共 58 条候选（跨源未去重），待人工核查；本轮未新增新闻。有限窗口或访问缺口：x, legacy。来源读取成功不代表完整覆盖。",
  "schedule": "周一至周五 09:30 · 北京时间",
  "automation_enabled": true,
  "automation_id": "aiflow",
- "editorial_mode": "source-reviewed",
- "review_status": "reviewed-with-coverage-gaps",
+ "editorial_mode": "manual",
+ "review_status": "pending",
  "source_coverage": [
   {
    "source": "x",
-   "status": "failed",
-   "checked_at": "2026-11-28T08:27:10+00:00",
-   "accounts_attempted": 54,
-   "accounts_read": 0,
-   "posts_read": 0,
-   "candidates": 0,
-   "warnings": [
-    "54 个启用主页逐一请求均返回 HTTP 403，本轮未读到帖子。回看目标从 11 月 27 日成功巡检前 48 小时起算；该次仅有整轮时间，未伪造逐账号时间或完整覆盖。",
-    "额外尝试的 12 条具体 X 原帖同样未能读到，未用搜索摘要或镜像替代原文。"
+   "status": "partial",
+   "exit_code": 0,
+   "warnings": [],
+   "candidates": 8,
+   "accounts_read": 53,
+   "failures": [
+    {
+     "handle": "cursor_ai",
+     "reason": "账号不存在"
+    }
    ]
   },
   {
    "source": "news",
    "status": "read",
-   "checked_at": "2026-11-28T16:27:08+08:00",
-   "feeds_attempted": 10,
-   "feeds_read": 10,
-   "candidates": 21,
-   "days_requested": 5,
+   "exit_code": 0,
+   "warnings": [],
+   "candidates": 24,
+   "failures": [],
    "details": [
     {
      "source": "OpenAI 官方",
-     "read": 1430,
-     "count": 0,
+     "read": 1444,
+     "count": 2,
      "error": null
     },
     {
@@ -107,25 +107,25 @@
     {
      "source": "雷峰网",
      "read": 20,
-     "count": 6,
+     "count": 1,
      "error": null
     },
     {
      "source": "IT之家",
      "read": 60,
-     "count": 5,
+     "count": 8,
      "error": null
     },
     {
      "source": "钛媒体",
-     "read": 18,
-     "count": 1,
+     "read": 17,
+     "count": 0,
      "error": null
     },
     {
      "source": "极客公园",
      "read": 30,
-     "count": 2,
+     "count": 1,
      "error": null
     },
     {
@@ -137,13 +137,13 @@
     {
      "source": "TechCrunch AI",
      "read": 20,
-     "count": 4,
+     "count": 8,
      "error": null
     },
     {
      "source": "TechCrunch Layoffs",
      "read": 20,
-     "count": 0,
+     "count": 1,
      "error": null
     },
     {
@@ -152,99 +152,78 @@
      "count": 1,
      "error": null
     }
-   ],
-   "failures": [],
-   "warnings": [
-    "仅扫描各源当前 RSS 条目；请求回看五天，不代表完整历史覆盖。纯产品、常规小额融资及已有记录已排除。"
    ]
   },
   {
    "source": "links",
-   "status": "empty",
-   "checked_at": "2026-11-28T16:32:16+08:00",
-   "candidates": 0
+   "status": "read",
+   "exit_code": 0,
+   "warnings": [],
+   "candidates": 1,
+   "failures": [],
+   "details": []
   },
   {
    "source": "legacy",
    "status": "partial",
-   "checked_at": "2026-11-28T16:28:37+08:00",
+   "exit_code": 0,
+   "warnings": [
+    "! VentureBeat AI 拉取失败：HTTP Error 308: Permanent Redirect",
+    "! Semafor Tech 拉取失败：<urlopen error timed out>",
+    "! The Register AI 拉取失败：not well-formed (invalid token): line 7, column 22",
+    "! 华尔街见闻快讯 @ https://rsshub.rssforever.com 失败：HTTP Error 503: Service Unavailable"
+   ],
    "candidates": 25,
-   "days_requested": 5,
+   "failures": [],
    "details": [
     {
      "source": "dinq",
-     "count": 12,
+     "count": 9,
      "error": null,
-     "seconds": 1.4
+     "seconds": 2.5
     },
     {
      "source": "rss",
-     "count": 10,
+     "count": 11,
      "error": null,
-     "seconds": 8.1
+     "seconds": 72.1
     },
     {
      "source": "rsshub",
      "count": 2,
      "error": null,
-     "seconds": 36.2
+     "seconds": 6.9
     },
     {
      "source": "latepost",
      "count": 1,
      "error": null,
-     "seconds": 0.3
+     "seconds": 0.5
     },
     {
      "source": "zhihu",
-     "count": 0,
+     "count": 1,
      "error": null,
      "seconds": 0.3
     },
     {
      "source": "hn",
-     "count": 2,
+     "count": 3,
      "error": null,
-     "seconds": 10.3
+     "seconds": 14.0
     },
     {
      "source": "blind",
      "count": 11,
      "error": null,
-     "seconds": 29.8
+     "seconds": 60.3
     },
     {
      "source": "buzz",
      "count": 12,
      "error": null,
-     "seconds": 14.8
+     "seconds": 15.1
     }
-   ],
-   "warnings": [
-    "扩展 RSS 的 Semafor Tech、The Register AI 返回 404；华尔街见闻首个 RSSHub 实例返回 503 后，备用实例成功读到条目。",
-    "DINQ、首页、HN、Blind 与搜索索引仅作线索发现，日期和时间线可能不完整。未来日期、匿名传闻及缺少具体原文的候选未自动发布。"
-   ]
-  },
-  {
-   "source": "原始公告与具名报道核查",
-   "status": "read",
-   "checked_at": "2026-11-28T16:32:16+08:00",
-   "candidates": 11,
-   "new_record_ids": [
-    "alibaba-qwen-20261126-north-america-hiring",
-    "xpeng-20261124-chen-jie",
-    "tencent-20261123-xiaowei-agent-hiring",
-    "alibaba-qwen-20261127-zhou-hao-denial",
-    "anthropic-20261121-aahana-dhar",
-    "peptone-20261124-deepak-sampath",
-    "nutanix-20261124-ceo-succession",
-    "characterai-20261124-chat-auction-objection",
-    "un-ai-panel-20261124-cochairs",
-    "amazon-20261123-decart-team",
-    "epochal-20261124-founding-team"
-   ],
-   "warnings": [
-    "按原公告或报道日期归档，另补录 11 月 21 日传播负责人履新及 11 月 23 日岗位、团队消息；未把巡检日作为事件日。签约、拟任与当事方声明分别保留原有状态。"
    ]
   }
  ],
